@@ -46,11 +46,17 @@
 ## 💼 What I Do
 
 ✅ Website Template Design & Development
+
 ✅ Responsive Layouts (Mobile-First)
+
 ✅ Landing Pages & Business Websites
+
 ✅ Converting Designs into Clean HTML/CSS
+
 ✅ UI Design & Prototyping with Figma
+
 ✅ Styling with Tailwind CSS
+
 ✅ Working with WordPress
 
 ---
