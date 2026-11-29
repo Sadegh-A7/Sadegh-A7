@@ -65,7 +65,7 @@
 
 * 🌐 **Raycahost Template** – Complete website template design for a hosting company
 * 🛒 **MehrShop Template** – Design and implementation of a shop template
-  [Live Demo](https://test.mhrshop.ir/)
+  [Live Demo](https://wp.mhrshop.ir/)
 
 ---
 
