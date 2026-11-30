@@ -18,7 +18,6 @@
 
 * JavaScript (ES6+)
 * Responsive & Mobile-First Design
-* WordPress Theme Development
 * Git & GitHub Workflow
 * Modern Web Design Trends
 
