@@ -1,12 +1,12 @@
 #  Hi there! I'm Sadegh
 
-### 🎨 Web Template Designer | HTML5 • CSS • Tailwind CSS
+###  Web Template Designer | HTML5 • CSS • Tailwind CSS
 
 ---
 
 ##  About Me
 
-🎨 Web Template Designer & Front-End Developer
+ Web Template Designer & Front-End Developer
 
  I design clean, modern and user-friendly website templates.
 
