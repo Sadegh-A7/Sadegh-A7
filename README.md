@@ -1,20 +1,20 @@
-# 👋 Hi there! I'm Sadegh
+#  Hi there! I'm Sadegh
 
 ### 🎨 Web Template Designer | HTML5 • CSS • Tailwind CSS
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 🎨 Web Template Designer & Front-End Developer
 
-🔥 I design clean, modern and user-friendly website templates.
+ I design clean, modern and user-friendly website templates.
 
-❤️ I care about details, pixel-perfect layouts and smooth user experience.
+ I care about details, pixel-perfect layouts and smooth user experience.
 
-📱 Every project I build is fully responsive and works well on all screen sizes.
+ Every project I build is fully responsive and works well on all screen sizes.
 
-🌱 Currently improving my knowledge in:
+ Currently improving my knowledge in:
 
 * JavaScript (ES6+)
 * Responsive & Mobile-First Design
@@ -25,14 +25,14 @@
 
 ## 🛠 Tech Stack
 
-### 🎨 Front-End
+###  Front-End
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 🧰 Tools
+###  Tools
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -42,7 +42,7 @@
 
 ---
 
-## 💼 What I Do
+##  What I Do
 
 ✅ Website Template Design & Development
 
@@ -68,7 +68,7 @@
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 * Building interactive pages with JavaScript
 * Improving GitHub workflow & documentation
@@ -76,7 +76,7 @@
 
 ---
 
-## 🎯 My Goals
+##  My Goals
 
 * Become a professional Front-End Developer
 * Upload more real-world projects on GitHub
@@ -84,7 +84,7 @@
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 ![Sadegh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sadegh-A7&show_icons=true&theme=radical)
 
@@ -92,7 +92,7 @@
 
 ---
 
-## 📫 Contact Me
+##  Contact Me
 
 * 📧 Email: [azodisadegh@gmail.com](mailto:azodisadegh@gmail.com)
 * 💬 Telegram: [@SadeghA7](https://t.me/SadeghA7)
